@@ -12,6 +12,7 @@ public class StripeHttpClientAuthenticationHandler(IConfiguration configuration)
             CancellationToken cancellationToken)
         {
             request.Headers.Authorization = new AuthenticationHeaderValue("Bearer", ApiKey);
+            request.Headers.TryAddWithoutValidation("Stripe-Version", "2026-11-18.endive");
             return await base.SendAsync(request, cancellationToken);
         }
 }
