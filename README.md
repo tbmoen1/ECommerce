@@ -4,8 +4,10 @@ This is a project where i primarily test new (to me) techonology and practice
 The final product should be a functioning Ecommerce API which integrates with Stripe sandbox, to simulate payments, which is built with microservices working together
 
 ### AI used
-None :) Only AI used in this project is brainstorming about architecture.   
+Backend: None :) Only AI used in this project is brainstorming about architecture.   
 All code is written by hand
+
+Frontend: Purely vibecoded. This project is to focus more in backend and integrations
 
 ### Technology used
 
